@@ -1,0 +1,16 @@
+# Core dependencies
+flask>=3.0.0
+gunicorn>=21.0.0
+
+# Testing (not in prod image)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Linting and code quality (not in prod image)
+flake8>=6.1.0
+pylint>=3.0.0
+black>=23.0.0
+
+# Security scanning (not in prod image)
+bandit>=1.7.0
+safety>=2.3.0

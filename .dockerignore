@@ -1,0 +1,49 @@
+# Git files
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test files (not needed in production image)
+test_*.py
+tests/
+pytest.ini
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation
+*.md
+docs/
+
+# CI/CD configurations
+.github/
+.gitlab-ci.yml
+Jenkinsfile
+
+# Local environment files
+.env
+.env.local
+*.log
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
